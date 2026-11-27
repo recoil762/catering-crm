@@ -44,4 +44,5 @@ WHAT'S NEW (November 27, 2026)
 - Add a new customer straight from the order screen with "+ New customer".
 - Generate Quote / Bill saves your changes first, so nothing typed is lost. Sending a quote moves a Lead to "Quote Sent".
 - Payments and adjustments are edited in the job window (no more pop-up boxes). Use the Receipt or Doc button beside one to make its document.
+- "Quote already completed" checkbox on the order screen for quotes you already gave the customer. It marks the order "Quote Sent" and stops the quote reminder.
 - Dashboard and statistics totals leave out declined and cancelled jobs. Outstanding balance counts booked and completed jobs only.
