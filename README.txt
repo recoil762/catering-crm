@@ -45,4 +45,5 @@ WHAT'S NEW (November 27, 2026)
 - Generate Quote / Bill saves your changes first, so nothing typed is lost. Sending a quote moves a Lead to "Quote Sent".
 - Payments and adjustments are edited in the job window (no more pop-up boxes). Use the Receipt or Doc button beside one to make its document.
 - "Quote already completed" checkbox on the order screen for quotes you already gave the customer. It marks the order "Quote Sent" and stops the quote reminder.
+- Email buttons: on each customer, in the job window, and on every quote, invoice, receipt and adjustment. They open a filled-in email in Outlook.com (change to Gmail, Outlook for work or your default email program in Settings). To attach the PDF, use Print / Save PDF first.
 - Dashboard and statistics totals leave out declined and cancelled jobs. Outstanding balance counts booked and completed jobs only.
