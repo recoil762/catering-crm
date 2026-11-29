@@ -1,6 +1,19 @@
 TONY'S CATERING COMPANY — LOCAL CATERING BUSINESS MANAGER
 
-START
+USE IT ON YOUR PHONE (RECOMMENDED)
+1. Open https://recoil762.github.io/catering-crm/ on your phone.
+2. Add it to your home screen: on iPhone, tap Share > Add to Home Screen; on Android, tap the menu > Add to Home screen (or Install app).
+3. Open the Calendar page and tap "Set up Google sync" (one time, about 5 minutes, free).
+It works offline once opened, and on your computer at the same address.
+
+GOOGLE SYNC (FREE, RUNS ON YOUR OWN GOOGLE ACCOUNT)
+- google-sync.gs is a small Google Apps Script. The app shows it with your private key already filled in, ready to copy into script.google.com.
+- Every time you save, it puts these on a Google Calendar named "Tony's Catering CRM": catering events (at the delivery time and address), tentative events for leads, quote due dates, deposit due dates, non-refundable dates, license and permit expirations (plus a reminder 30 days ahead), and everything on the Calendar page: birthdays, anniversaries and holidays (every year), vacations (multi-day), gigs, appointments and personal items.
+- Changed items are updated; deleted, cancelled or declined ones come off the calendar. It only ever touches its own calendar.
+- It also keeps a copy of your records in Google Drive ("Tony's Catering CRM data.json"), so your phone and computer share the same records. The newest save wins. License file attachments stay on the device they were added on.
+- No Claude, tokens or paid service is involved once it is set up.
+
+USE IT FROM A FOLDER ON A PC (OLD WAY, STILL WORKS)
 1. Extract the ZIP folder to a location on your Windows computer.
 2. Keep index.html and Logo.png together in the same folder.
 3. Double-click index.html. It opens in Google Chrome.
@@ -48,3 +61,9 @@ WHAT'S NEW (November 27, 2026)
 - Email buttons: on each customer, in the job window, and on every quote, invoice, receipt and adjustment. They open a filled-in email in Outlook.com (change to Gmail, Outlook for work or your default email program in Settings). To attach the PDF, use Print / Save PDF first.
 - Licenses & Files page for business paperwork not tied to a job (licenses, permits, certificates, insurance). Attach a PDF or photo, add an expiration date, and the dashboard reminds you 30 days before it expires. Files are stored in this browser and included in Export Backup.
 - Dashboard and statistics totals leave out declined and cancelled jobs. Outstanding balance counts booked and completed jobs only.
+
+WHAT'S NEW (November 29, 2026)
+- Runs on your phone from GitHub Pages and installs to the home screen. Works offline.
+- New Calendar page: add birthdays, anniversaries, holidays, vacations, gigs, appointments and personal items, and see everything coming up.
+- Free Google sync: everything goes on your Google Calendar automatically, and your records are backed up to Google Drive and shared between your phone and computer.
+- Delete and restore confirmations now show inside the app.
