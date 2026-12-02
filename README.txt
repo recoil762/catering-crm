@@ -49,3 +49,11 @@ WHAT'S NEW (November 27, 2026)
 - Email buttons: on each customer, in the job window, and on every quote, invoice, receipt and adjustment. They open a filled-in email in your business Outlook (Chef@tonyscateringco.com). You can switch to Outlook.com, Gmail or your default email program in Settings. To attach the PDF, use Print / Save PDF first.
 - Licenses & Files page for business paperwork not tied to a job (licenses, permits, certificates, insurance). Attach a PDF or photo, add an expiration date, and the dashboard reminds you 30 days before it expires. Files are stored in this browser and included in Export Backup.
 - Dashboard and statistics totals leave out declined and cancelled jobs. Outstanding balance counts booked and completed jobs only.
+
+WHAT'S NEW (December 2, 2026) — PHONE VERSION
+- The same index.html now works on a phone as well as a computer. There is no separate phone copy.
+- On a phone: the menu is a row of buttons across the top (swipe it sideways), job and customer lists show as cards, and line items, payments, adjustments, costs and ingredients each get their own labeled box.
+- The order window fills the screen, and Save Job / Cancel stay pinned at the bottom.
+- Tap a customer's phone number to call them.
+- On a phone, open https://recoil762.github.io/catering-crm/ and use "Add to Home Screen" to get an app icon.
+- IMPORTANT: your phone keeps its own records, separate from your computer. To copy records over, use Settings & Backup > Export Backup on one device, then Import Backup on the other. Import replaces the records on that device.
