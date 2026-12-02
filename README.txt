@@ -37,7 +37,8 @@ CURRENT CONTACT DETAILS
 Business name: Tony's Catering Company
 Card branding: Tony's Catering Co.
 Phone: 505-717-6050
-Email and website are blank until supplied in Settings.
+Email: Chef@tonyscateringco.com
+Website: tonyscateringco.com
 
 WHAT'S NEW (November 27, 2026)
 - Dates now follow your computer's local time. Before, anything done after about 5 PM was dated the next day.
@@ -45,6 +46,6 @@ WHAT'S NEW (November 27, 2026)
 - Generate Quote / Bill saves your changes first, so nothing typed is lost. Sending a quote moves a Lead to "Quote Sent".
 - Payments and adjustments are edited in the job window (no more pop-up boxes). Use the Receipt or Doc button beside one to make its document.
 - "Quote already completed" checkbox on the order screen for quotes you already gave the customer. It marks the order "Quote Sent" and stops the quote reminder.
-- Email buttons: on each customer, in the job window, and on every quote, invoice, receipt and adjustment. They open a filled-in email in Outlook.com (change to Gmail, Outlook for work or your default email program in Settings). To attach the PDF, use Print / Save PDF first.
+- Email buttons: on each customer, in the job window, and on every quote, invoice, receipt and adjustment. They open a filled-in email in your business Outlook (Chef@tonyscateringco.com). You can switch to Outlook.com, Gmail or your default email program in Settings. To attach the PDF, use Print / Save PDF first.
 - Licenses & Files page for business paperwork not tied to a job (licenses, permits, certificates, insurance). Attach a PDF or photo, add an expiration date, and the dashboard reminds you 30 days before it expires. Files are stored in this browser and included in Export Backup.
 - Dashboard and statistics totals leave out declined and cancelled jobs. Outstanding balance counts booked and completed jobs only.
