@@ -57,3 +57,9 @@ WHAT'S NEW (December 2, 2026) — PHONE VERSION
 - Tap a customer's phone number to call them.
 - On a phone, open https://recoil762.github.io/catering-crm/ and use "Add to Home Screen" to get an app icon.
 - IMPORTANT: your phone keeps its own records, separate from your computer. To copy records over, use Settings & Backup > Export Backup on one device, then Import Backup on the other. Import replaces the records on that device.
+
+WHAT'S NEW (December 3, 2026) — NAME YOUR DOCUMENTS
+- Every quote, invoice, receipt and adjustment can have its own name, such as "Gonzales Wedding – Final Quote".
+- Open the document (it opens by itself right after you make it, or tap View in Documents or in the job window). Type in the "Document name" box at the top and tap Save Name. You can change it any time.
+- The name shows on the document itself, in your document lists, as the email subject, and as the file name when you use Print / Save PDF.
+- You can search for documents by name on the Documents page. Leave the box empty to keep the usual number (like QTE-1234567).
